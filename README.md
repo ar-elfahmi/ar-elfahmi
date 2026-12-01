@@ -2,7 +2,14 @@
 
 <div align="center">
 
-<img src="./assets/github-header-banner.png" width="100%" alt="Alfian Rasyid El Fahmi — Full-Stack, Mobile, DevOps" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ar-elfahmi&mode=light&v=2026-12-01" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=ar-elfahmi&mode=dark&v=2026-12-01" width="100%" alt="Animated project map connecting Alfian's public repositories by shared languages and topics" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ar-elfahmi&mode=light&v=2026-12-01" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=ar-elfahmi&mode=dark&v=2026-12-01" width="100%" alt="Color legend for the languages used across the project map" />
+</picture>
 
 **Portfolio** → [elfahmi.tech](https://elfahmi.tech)
 
@@ -44,14 +51,11 @@ Also comfortable with: Midtrans (QRIS/VA), Let's Encrypt, Cloudflare, GitHub Con
 
 ## Projects
 
-| | |
-|---|---|
-| [**Kantin Kita**](https://github.com/ar-elfahmi/kantin-kita) · [live](https://kantin-kita.vercel.app) | Self-service campus canteen ordering with live QRIS payment. Laravel, Tailwind, Midtrans |
-| [**MindRest AI**](https://github.com/ar-elfahmi/MindRest_AI) | Ikigai-driven sleep therapy AI assistant for Android. Kotlin, Supabase, Gemini |
-| [**E-Ticketing Helpdesk**](https://github.com/ar-elfahmi/e-ticketing-helpdesk) | Multi-role IT helpdesk ticketing app. Flutter, Dart, Supabase |
-| [**LoadSync**](https://github.com/ar-elfahmi/LoadSync) | Solar energy management with load-shedding for mid-scale industry. Laravel |
-| [**RecDit**](https://github.com/ar-elfahmi/RecDit-RecommendationCredit) · [live](https://ar-elfahmi.github.io/RecDit-RecommendationCredit/) | Credit-limit recommender using Fuzzy Tsukamoto logic. Vanilla JS |
-| [**RSHP**](https://github.com/ar-elfahmi/Laravel-Rumah-Sakit-Pendidikan-AdminLTE) | Teaching-hospital management system. Laravel, AdminLTE |
+<table>
+  <tr><td><a href="https://github.com/ar-elfahmi/kantin-kita"><img src="./assets/project-cards/kantin-kita.svg" width="100%" alt="Kantin Kita — Self-service campus canteen with live QRIS payments. Built with Laravel · Tailwind · Midtrans." /></a><br/><sub><a href="https://kantin-kita.vercel.app">Live demo</a></sub></td><td><a href="https://github.com/ar-elfahmi/MindRest_AI"><img src="./assets/project-cards/mindrest-ai.svg" width="100%" alt="MindRest AI — Ikigai-based sleep therapy assistant for Android. Built with Kotlin · Supabase · Gemini." /></a></td></tr>
+  <tr><td><a href="https://github.com/ar-elfahmi/e-ticketing-helpdesk"><img src="./assets/project-cards/e-ticketing-helpdesk.svg" width="100%" alt="E-Ticketing Helpdesk — Multi-role IT helpdesk ticketing app. Built with Flutter · Dart · Supabase." /></a></td><td><a href="https://github.com/ar-elfahmi/LoadSync"><img src="./assets/project-cards/loadsync.svg" width="100%" alt="LoadSync — Solar energy management with load-shedding for mid-scale industry. Built with Laravel." /></a></td></tr>
+  <tr><td><a href="https://github.com/ar-elfahmi/RecDit-RecommendationCredit"><img src="./assets/project-cards/recdit.svg" width="100%" alt="RecDit — Credit-limit recommender using Fuzzy Tsukamoto logic. Built with Vanilla JavaScript." /></a><br/><sub><a href="https://ar-elfahmi.github.io/RecDit-RecommendationCredit/">Live demo</a></sub></td><td><a href="https://github.com/ar-elfahmi/Laravel-Rumah-Sakit-Pendidikan-AdminLTE"><img src="./assets/project-cards/rshp.svg" width="100%" alt="RSHP — Teaching-hospital management system. Built with Laravel · AdminLTE." /></a></td></tr>
+</table>
 
 <sub>All repositories: [github.com/ar-elfahmi?tab=repositories](https://github.com/ar-elfahmi?tab=repositories)</sub>
 
