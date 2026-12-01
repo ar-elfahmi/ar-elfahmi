@@ -14,21 +14,9 @@ Surabaya, Indonesia · Open to internships and junior roles
 
 ## About
 
-Informatics Engineering student at **Universitas Airlangga** who ships software end to end. I work across the stack — Laravel and Flutter apps on the front lines, and the infrastructure behind them: Docker, GitHub Actions, Nginx reverse proxy, zero-downtime blue-green deployments, and Ubuntu server management.
+I start by understanding the system, then build from first principles. Good software should make complex work clear and remain dependable in production.
 
-I believe in understanding a system from first principles, then building it to last.
-
-**Focus**
-
-- Full-stack web development (Laravel, Vue, Express)
-- Mobile development (Flutter, Kotlin)
-- CI/CD pipelines and blue-green deployment
-- Server and container management
-
-## Currently building
-
-- **CI/CD & blue-green deployment** — pipelines that test, audit, and build images, then deploy via a zero-downtime Nginx upstream flip, with healthchecks and instant rollback.
-- **Lean production infrastructure** — a containerized Vue + Express + Postgres monorepo behind an Nginx reverse proxy with Let's Encrypt HTTPS, kept healthy on low-RAM VPS.
+I study Informatics Engineering at **Universitas Airlangga**, applying that belief to web and mobile products and the infrastructure behind them.
 
 ## Tech stack
 
@@ -45,12 +33,17 @@ Also comfortable with: Midtrans (QRIS/VA), Let's Encrypt, Cloudflare, GitHub Con
 ## Projects
 
 <table>
-  <tr><td><a href="https://github.com/ar-elfahmi/kantin-kita"><img src="./assets/project-cards/kantin-kita.svg" width="100%" alt="Kantin Kita — Self-service campus canteen with live QRIS payments. Built with Laravel · Tailwind · Midtrans." /></a></td><td><a href="https://github.com/ar-elfahmi/MindRest_AI"><img src="./assets/project-cards/mindrest-ai.svg" width="100%" alt="MindRest AI — Ikigai-based sleep therapy assistant for Android. Built with Kotlin · Supabase · Gemini." /></a></td></tr>
-  <tr><td><a href="https://github.com/ar-elfahmi/e-ticketing-helpdesk"><img src="./assets/project-cards/e-ticketing-helpdesk.svg" width="100%" alt="E-Ticketing Helpdesk — Multi-role IT helpdesk ticketing app. Built with Flutter · Dart · Supabase." /></a></td><td><a href="https://github.com/ar-elfahmi/LoadSync"><img src="./assets/project-cards/loadsync.svg" width="100%" alt="LoadSync — Solar energy management with load-shedding for mid-scale industry. Built with Laravel." /></a></td></tr>
-  <tr><td><a href="https://github.com/ar-elfahmi/RecDit-RecommendationCredit"><img src="./assets/project-cards/recdit.svg" width="100%" alt="RecDit — Credit-limit recommender using Fuzzy Tsukamoto logic. Built with Vanilla JavaScript." /></a></td><td><a href="https://github.com/ar-elfahmi/Laravel-Rumah-Sakit-Pendidikan-AdminLTE"><img src="./assets/project-cards/rshp.svg" width="100%" alt="RSHP — Teaching-hospital management system. Built with Laravel · AdminLTE." /></a></td></tr>
+  <tr>
+    <td><a href="https://github.com/ar-elfahmi/SkillBridge"><img src="./assets/project-cards/skillbridge.svg" width="100%" alt="SkillBridge: Maps RPS competencies to industry roles and recommends learning paths. Built with PHP and TypeScript." /></a></td>
+    <td><a href="https://github.com/ar-elfahmi/MindRest_AI"><img src="./assets/project-cards/mindrest-ai.svg" width="100%" alt="MindRest AI: Ikigai-based sleep therapy assistant for Android. Built with Kotlin, Supabase, and Gemini." /></a></td>
+    <td><a href="https://github.com/ar-elfahmi/kantin-kita"><img src="./assets/project-cards/kantin-kita.svg" width="100%" alt="Kantin Kita: Self-service campus canteen with live QRIS payments. Built with Laravel, Tailwind, and Midtrans." /></a></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td><a href="https://github.com/ar-elfahmi/RecDit-RecommendationCredit"><img src="./assets/project-cards/recdit.svg" width="100%" alt="RecDit: Credit-limit recommender using Fuzzy Tsukamoto logic. Built with Vanilla JavaScript." /></a></td>
+    <td><a href="https://github.com/ar-elfahmi/e-ticketing-helpdesk"><img src="./assets/project-cards/e-ticketing-helpdesk.svg" width="100%" alt="E-Ticketing Helpdesk: Multi-role IT helpdesk ticketing app. Built with Flutter, Dart, and Supabase." /></a></td>
+  </tr>
 </table>
-
-<sub>All repositories: [github.com/ar-elfahmi?tab=repositories](https://github.com/ar-elfahmi?tab=repositories)</sub>
 
 ## Connect
 

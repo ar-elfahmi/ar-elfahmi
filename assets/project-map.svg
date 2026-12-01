@@ -1,189 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Animated map of 18 public repositories by Alfian Rasyid El Fahmi">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Animated route map of 11 selected public repositories by Alfian Rasyid El Fahmi">
 <rect width="100%" height="100%" rx="18" fill="#0d1117"/>
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
   .eyebrow{fill:#3fb950;font:12px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:2px}
   .title{fill:#f0f6fc;font-size:27px;font-weight:700;letter-spacing:-.5px}
   .subtitle{fill:#9198a1;font-size:14px}
-  .repo{fill:#c9d1d9;font-size:12px}
-  .count{fill:#8b949e;font:10px ui-monospace,SFMono-Regular,Consolas,monospace}
+  .repo{fill:#d0d7de;font-size:12px}
   .legend{fill:#9da7b3;font:12px ui-monospace,SFMono-Regular,Consolas,monospace}
   .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.2s ease-out forwards}
   .pop{transform:scale(0);transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.2,1.4,.4,1) forwards}
+  .halo{transform-box:fill-box;transform-origin:center;animation:pulse 3.6s ease-in-out infinite}
   @keyframes draw{to{stroke-dashoffset:0}}
   @keyframes pop{to{transform:scale(1)}}
+  @keyframes pulse{50%{transform:scale(1.5);opacity:.18}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;transform:none!important}}
 </style>
-<text x="48" y="42" class="eyebrow">PROJECT MAP</text>
-<text x="48" y="78" class="title">Everything I build, and how it connects</text>
-<text x="48" y="104" class="subtitle">18 recent public repositories · lines connect projects that share a language</text>
-<path id="repo-0" d="M600,382 Q618.0,263.0 600.0,144.0" fill="none" stroke="#f7523f" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.00s"/>
-<circle r="2.4" fill="#f7523f"><animateMotion dur="4s" begin="0.00s" repeatCount="indefinite"><mpath href="#repo-0"/></animateMotion></circle>
-<path id="repo-1" d="M600,382 Q689.8,270.2 743.6,158.4" fill="none" stroke="#f7523f" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.04s"/>
-<circle r="2.4" fill="#f7523f"><animateMotion dur="5s" begin="0.18s" repeatCount="indefinite"><mpath href="#repo-1"/></animateMotion></circle>
-<path id="repo-2" d="M600,382 Q753.0,290.8 870.0,199.7" fill="none" stroke="#f7523f" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.07s"/>
-<circle r="2.4" fill="#f7523f"><animateMotion dur="6s" begin="0.36s" repeatCount="indefinite"><mpath href="#repo-2"/></animateMotion></circle>
-<path id="repo-3" d="M600,382 Q799.9,322.5 963.7,263.0" fill="none" stroke="#f7523f" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.11s"/>
-<circle r="2.4" fill="#f7523f"><animateMotion dur="7s" begin="0.54s" repeatCount="indefinite"><mpath href="#repo-3"/></animateMotion></circle>
-<path id="repo-4" d="M600,382 Q824.8,361.3 1013.6,340.7" fill="none" stroke="#00add8" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.14s"/>
-<circle r="2.4" fill="#00add8"><animateMotion dur="4s" begin="0.72s" repeatCount="indefinite"><mpath href="#repo-4"/></animateMotion></circle>
-<path id="repo-5" d="M600,382 Q824.8,402.7 1013.6,423.3" fill="none" stroke="#00add8" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.18s"/>
-<circle r="2.4" fill="#00add8"><animateMotion dur="5s" begin="0.90s" repeatCount="indefinite"><mpath href="#repo-5"/></animateMotion></circle>
-<path id="repo-6" d="M600,382 Q799.9,441.5 963.7,501.0" fill="none" stroke="#00add8" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.21s"/>
-<circle r="2.4" fill="#00add8"><animateMotion dur="6s" begin="1.08s" repeatCount="indefinite"><mpath href="#repo-6"/></animateMotion></circle>
-<path id="repo-7" d="M600,382 Q753.0,473.2 870.0,564.3" fill="none" stroke="#00b4ab" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.25s"/>
-<circle r="2.4" fill="#00b4ab"><animateMotion dur="7s" begin="1.26s" repeatCount="indefinite"><mpath href="#repo-7"/></animateMotion></circle>
-<path id="repo-8" d="M600,382 Q689.8,493.8 743.6,605.6" fill="none" stroke="#00b4ab" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.28s"/>
-<circle r="2.4" fill="#00b4ab"><animateMotion dur="4s" begin="1.44s" repeatCount="indefinite"><mpath href="#repo-8"/></animateMotion></circle>
-<path id="repo-9" d="M600,382 Q618.0,501.0 600.0,620.0" fill="none" stroke="#f1e05a" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.32s"/>
-<circle r="2.4" fill="#f1e05a"><animateMotion dur="5s" begin="1.62s" repeatCount="indefinite"><mpath href="#repo-9"/></animateMotion></circle>
-<path id="repo-10" d="M600,382 Q546.2,493.8 456.4,605.6" fill="none" stroke="#f1e05a" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.35s"/>
-<circle r="2.4" fill="#f1e05a"><animateMotion dur="6s" begin="1.80s" repeatCount="indefinite"><mpath href="#repo-10"/></animateMotion></circle>
-<path id="repo-11" d="M600,382 Q483.0,473.2 330.0,564.3" fill="none" stroke="#f34b7d" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.39s"/>
-<circle r="2.4" fill="#f34b7d"><animateMotion dur="7s" begin="1.98s" repeatCount="indefinite"><mpath href="#repo-11"/></animateMotion></circle>
-<path id="repo-12" d="M600,382 Q436.1,441.5 236.3,501.0" fill="none" stroke="#e34c26" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.42s"/>
-<circle r="2.4" fill="#e34c26"><animateMotion dur="4s" begin="2.16s" repeatCount="indefinite"><mpath href="#repo-12"/></animateMotion></circle>
-<path id="repo-13" d="M600,382 Q411.2,402.7 186.4,423.3" fill="none" stroke="#a97bff" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.46s"/>
-<circle r="2.4" fill="#a97bff"><animateMotion dur="5s" begin="2.34s" repeatCount="indefinite"><mpath href="#repo-13"/></animateMotion></circle>
-<path id="repo-14" d="M600,382 Q411.2,361.3 186.4,340.7" fill="none" stroke="#8b949e" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.49s"/>
-<circle r="2.4" fill="#8b949e"><animateMotion dur="6s" begin="2.52s" repeatCount="indefinite"><mpath href="#repo-14"/></animateMotion></circle>
-<path id="repo-15" d="M600,382 Q436.1,322.5 236.3,263.0" fill="none" stroke="#777bb4" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.53s"/>
-<circle r="2.4" fill="#777bb4"><animateMotion dur="7s" begin="2.70s" repeatCount="indefinite"><mpath href="#repo-15"/></animateMotion></circle>
-<path id="repo-16" d="M600,382 Q483.0,290.8 330.0,199.7" fill="none" stroke="#3572a5" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.56s"/>
-<circle r="2.4" fill="#3572a5"><animateMotion dur="4s" begin="2.88s" repeatCount="indefinite"><mpath href="#repo-16"/></animateMotion></circle>
-<path id="repo-17" d="M600,382 Q546.2,270.2 456.4,158.4" fill="none" stroke="#3178c6" stroke-opacity=".22" stroke-width="1.1" class="draw" pathLength="1" style="animation-delay:0.60s"/>
-<circle r="2.4" fill="#3178c6"><animateMotion dur="5s" begin="3.06s" repeatCount="indefinite"><mpath href="#repo-17"/></animateMotion></circle>
-<path id="shared-0" d="M600.0,144.0 Q671.8,135.2 743.6,158.4" fill="none" stroke="#f7523f" stroke-opacity=".55" stroke-width="1.7" class="draw" pathLength="1" style="animation-delay:0.63s"/>
-<circle r="2.8" fill="#f7523f"><animateMotion dur="4.5s" begin="1.20s" repeatCount="indefinite"><mpath href="#shared-0"/></animateMotion></circle>
-<path id="shared-1" d="M743.6,158.4 Q806.8,163.0 870.0,199.7" fill="none" stroke="#f7523f" stroke-opacity=".55" stroke-width="1.7" class="draw" pathLength="1" style="animation-delay:0.67s"/>
-<circle r="2.8" fill="#f7523f"><animateMotion dur="5.5s" begin="1.32s" repeatCount="indefinite"><mpath href="#shared-1"/></animateMotion></circle>
-<path id="shared-2" d="M870.0,199.7 Q916.9,215.3 963.7,263.0" fill="none" stroke="#f7523f" stroke-opacity=".55" stroke-width="1.7" class="draw" pathLength="1" style="animation-delay:0.70s"/>
-<circle r="2.8" fill="#f7523f"><animateMotion dur="6.5s" begin="1.44s" repeatCount="indefinite"><mpath href="#shared-2"/></animateMotion></circle>
-<path id="shared-4" d="M1013.6,340.7 Q1013.6,366.0 1013.6,423.3" fill="none" stroke="#00add8" stroke-opacity=".55" stroke-width="1.7" class="draw" pathLength="1" style="animation-delay:0.77s"/>
-<circle r="2.8" fill="#00add8"><animateMotion dur="5.5s" begin="1.68s" repeatCount="indefinite"><mpath href="#shared-4"/></animateMotion></circle>
-<path id="shared-5" d="M1013.6,423.3 Q988.7,446.2 963.7,501.0" fill="none" stroke="#00add8" stroke-opacity=".55" stroke-width="1.7" class="draw" pathLength="1" style="animation-delay:0.81s"/>
-<circle r="2.8" fill="#00add8"><animateMotion dur="6.5s" begin="1.80s" repeatCount="indefinite"><mpath href="#shared-5"/></animateMotion></circle>
-<path id="shared-7" d="M870.0,564.3 Q806.8,569.0 743.6,605.6" fill="none" stroke="#00b4ab" stroke-opacity=".55" stroke-width="1.7" class="draw" pathLength="1" style="animation-delay:0.88s"/>
-<circle r="2.8" fill="#00b4ab"><animateMotion dur="5.5s" begin="2.04s" repeatCount="indefinite"><mpath href="#shared-7"/></animateMotion></circle>
-<path id="shared-9" d="M600.0,620.0 Q528.2,596.8 456.4,605.6" fill="none" stroke="#f1e05a" stroke-opacity=".55" stroke-width="1.7" class="draw" pathLength="1" style="animation-delay:0.95s"/>
-<circle r="2.8" fill="#f1e05a"><animateMotion dur="4.5s" begin="2.28s" repeatCount="indefinite"><mpath href="#shared-9"/></animateMotion></circle>
-<circle cx="600" cy="382" r="25" fill="#161b22" stroke="#c9d1d9" stroke-opacity=".8" stroke-width="1.5" class="pop"/>
-<circle cx="600" cy="382" r="6" fill="#f0f6fc"/>
-<text x="600" y="428" text-anchor="middle" class="repo">ar-elfahmi</text>
-<g class="pop" style="animation-delay:0.20s"><title>antrian-realtime · Blade · 0 stars</title>
-<circle cx="600.0" cy="144.0" r="7.0" fill="#f7523f" fill-opacity=".9"/>
-<circle cx="600.0" cy="144.0" r="15.0" fill="#f7523f" fill-opacity=".09"/>
-<text x="600.0" y="130.0" text-anchor="middle" class="repo">antrian-realtime</text>
-<text x="600.0" y="145.0" text-anchor="middle" class="count">★ 0</text>
+<text x="48" y="42" class="eyebrow">PROJECT ROUTES</text>
+<text x="48" y="78" class="title">How my projects connect</text>
+<text x="48" y="104" class="subtitle">Shared-language routes across a world-map motif · layout is illustrative</text>
+<g fill="#111c25" stroke="#283744" stroke-width="1.2" opacity=".9">
+  <path d="M143 218l25-25 34-11 22 8 21-9 29 8 20 18 24 8 18 19-10 15-24 5-15 21-17 8-11 24-18 14-12 31-16-6-12-23-19-8-11-26-19-5-12-22-20-9-1-22-18-14 11-21z"/>
+  <path d="M321 320l19 6 14 19 9 26-5 25 13 27-9 24-12 28-14-9-9-31-12-20-4-29-13-22 9-23z"/>
+  <path d="M476 219l17-10 20 5 13-9 25 5 15-10 21 7 15-9 24 9 18-7 25 12 22-5 20 12 23-7 24 11 25-6 20 10 29-6 22 13 29-5 23 16 20 3 18 18-10 13-23-4-20 12-23-7-21 18-20-5-17 18-22-2-15-17-20 7-18-14-21 8-18-14-23 8-16-18-21 7-17-14-23 5-13-15-20 4-12-15-18 2-13-15-18 4-13-13-20 4-13-13-18 5-16-14z"/>
+  <path d="M548 286l22-10 22 6 14 20 2 22-12 23-7 25-16 21-13-7-12-26-10-20 5-22-10-21z"/>
+  <path d="M856 399l19-8 22 5 17 17-8 17-19 8-22-7-14-14z"/>
+  <path d="M932 258l14-5 11 8-8 10-14-3zM398 193l12-8 14 4 5 12-10 8-15-5zM912 433l8 3 3 7-7 5-7-6z"/>
 </g>
-<g class="pop" style="animation-delay:0.24s"><title>kantin-kita · Blade · 0 stars</title>
-<circle cx="743.6" cy="158.4" r="7.0" fill="#f7523f" fill-opacity=".9"/>
-<circle cx="743.6" cy="158.4" r="15.0" fill="#f7523f" fill-opacity=".09"/>
-<text x="755.6" y="144.4" text-anchor="start" class="repo">kantin-kita</text>
-<text x="755.6" y="159.4" text-anchor="start" class="count">★ 0</text>
+<path id="route-0" d="M356,245 Q595.9,286.5 838,260" fill="none" stroke="#f7523f" stroke-opacity=".72" stroke-width="2.1" class="draw" pathLength="1" style="animation-delay:0.00s"/>
+<circle r="3.2" fill="#f7523f"><animateMotion dur="4s" begin="0.00s" repeatCount="indefinite"><mpath href="#route-0"/></animateMotion></circle>
+<path id="route-1" d="M430,425 Q689.4,386.5 950,416" fill="none" stroke="#e34c26" stroke-opacity=".72" stroke-width="2.1" class="draw" pathLength="1" style="animation-delay:0.12s"/>
+<circle r="3.2" fill="#e34c26"><animateMotion dur="5s" begin="0.45s" repeatCount="indefinite"><mpath href="#route-1"/></animateMotion></circle>
+<path id="route-2" d="M552,366 Q648.5,329.0 701,240" fill="none" stroke="#00add8" stroke-opacity=".72" stroke-width="2.1" class="draw" pathLength="1" style="animation-delay:0.24s"/>
+<circle r="3.2" fill="#00add8"><animateMotion dur="6s" begin="0.90s" repeatCount="indefinite"><mpath href="#route-2"/></animateMotion></circle>
+<g class="pop" style="animation-delay:0.00s"><title>SkillBridge · PHP</title>
+<circle cx="190" cy="248" r="14" fill="#777bb4" fill-opacity=".1" class="halo"/>
+<circle cx="190" cy="248" r="6.5" fill="#777bb4" stroke="#0d1117" stroke-width="2"/>
+<text x="203" y="236" text-anchor="start" class="repo">SkillBridge</text>
 </g>
-<g class="pop" style="animation-delay:0.28s"><title>kasir-warkop-kos · Blade · 0 stars</title>
-<circle cx="870.0" cy="199.7" r="7.0" fill="#f7523f" fill-opacity=".9"/>
-<circle cx="870.0" cy="199.7" r="15.0" fill="#f7523f" fill-opacity=".09"/>
-<text x="882.0" y="185.7" text-anchor="start" class="repo">kasir-warkop-kos</text>
-<text x="882.0" y="200.7" text-anchor="start" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.05s"><title>MindRest_AI · Kotlin</title>
+<circle cx="303" cy="278" r="14" fill="#a97bff" fill-opacity=".1" class="halo"/>
+<circle cx="303" cy="278" r="6.5" fill="#a97bff" stroke="#0d1117" stroke-width="2"/>
+<text x="316" y="300" text-anchor="start" class="repo">MindRest_AI</text>
 </g>
-<g class="pop" style="animation-delay:0.32s"><title>nfc-absensi · Blade · 0 stars</title>
-<circle cx="963.7" cy="263.0" r="7.0" fill="#f7523f" fill-opacity=".9"/>
-<circle cx="963.7" cy="263.0" r="15.0" fill="#f7523f" fill-opacity=".09"/>
-<text x="975.7" y="249.0" text-anchor="start" class="repo">nfc-absensi</text>
-<text x="975.7" y="264.0" text-anchor="start" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.10s"><title>kantin-kita · Blade</title>
+<circle cx="356" cy="245" r="14" fill="#f7523f" fill-opacity=".1" class="halo"/>
+<circle cx="356" cy="245" r="6.5" fill="#f7523f" stroke="#0d1117" stroke-width="2"/>
+<text x="369" y="233" text-anchor="start" class="repo">kantin-kita</text>
 </g>
-<g class="pop" style="animation-delay:0.36s"><title>latihan-fiber · Go · 0 stars</title>
-<circle cx="1013.6" cy="340.7" r="7.0" fill="#00add8" fill-opacity=".9"/>
-<circle cx="1013.6" cy="340.7" r="15.0" fill="#00add8" fill-opacity=".09"/>
-<text x="1025.6" y="344.7" text-anchor="start" class="repo">latihan-fiber</text>
-<text x="1025.6" y="359.7" text-anchor="start" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.15s"><title>RecDit-RecommendationCredit · HTML</title>
+<circle cx="430" cy="425" r="14" fill="#e34c26" fill-opacity=".1" class="halo"/>
+<circle cx="430" cy="425" r="6.5" fill="#e34c26" stroke="#0d1117" stroke-width="2"/>
+<text x="443" y="447" text-anchor="start" class="repo">RecDit-Recommend…</text>
 </g>
-<g class="pop" style="animation-delay:0.40s"><title>ruangku-backend · Go · 0 stars</title>
-<circle cx="1013.6" cy="423.3" r="7.0" fill="#00add8" fill-opacity=".9"/>
-<circle cx="1013.6" cy="423.3" r="15.0" fill="#00add8" fill-opacity=".09"/>
-<text x="1025.6" y="427.3" text-anchor="start" class="repo">ruangku-backend</text>
-<text x="1025.6" y="442.3" text-anchor="start" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.20s"><title>e-ticketing-helpdesk · Dart</title>
+<circle cx="516" cy="247" r="14" fill="#00b4ab" fill-opacity=".1" class="halo"/>
+<circle cx="516" cy="247" r="6.5" fill="#00b4ab" stroke="#0d1117" stroke-width="2"/>
+<text x="529" y="235" text-anchor="start" class="repo">e-ticketing-help…</text>
 </g>
-<g class="pop" style="animation-delay:0.44s"><title>SIAKAD-Mini · Go · 0 stars</title>
-<circle cx="963.7" cy="501.0" r="7.0" fill="#00add8" fill-opacity=".9"/>
-<circle cx="963.7" cy="501.0" r="15.0" fill="#00add8" fill-opacity=".09"/>
-<text x="975.7" y="521.0" text-anchor="start" class="repo">SIAKAD-Mini</text>
-<text x="975.7" y="536.0" text-anchor="start" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.25s"><title>ruangku-backend · Go</title>
+<circle cx="552" cy="366" r="14" fill="#00add8" fill-opacity=".1" class="halo"/>
+<circle cx="552" cy="366" r="6.5" fill="#00add8" stroke="#0d1117" stroke-width="2"/>
+<text x="565" y="388" text-anchor="start" class="repo">ruangku-backend</text>
 </g>
-<g class="pop" style="animation-delay:0.48s"><title>434241047_Alfian-Rasyid-El-Fahmi_B1_UTS · Dart · 0 stars</title>
-<circle cx="870.0" cy="564.3" r="7.0" fill="#00b4ab" fill-opacity=".9"/>
-<circle cx="870.0" cy="564.3" r="15.0" fill="#00b4ab" fill-opacity=".09"/>
-<text x="882.0" y="584.3" text-anchor="start" class="repo">434241047_Alfian…</text>
-<text x="882.0" y="599.3" text-anchor="start" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.30s"><title>membran-iot-3d · JavaScript</title>
+<circle cx="625" cy="431" r="14" fill="#f1e05a" fill-opacity=".1" class="halo"/>
+<circle cx="625" cy="431" r="6.5" fill="#f1e05a" stroke="#0d1117" stroke-width="2"/>
+<text x="612" y="419" text-anchor="end" class="repo">membran-iot-3d</text>
 </g>
-<g class="pop" style="animation-delay:0.52s"><title>e-ticketing-helpdesk · Dart · 0 stars</title>
-<circle cx="743.6" cy="605.6" r="7.0" fill="#00b4ab" fill-opacity=".9"/>
-<circle cx="743.6" cy="605.6" r="15.0" fill="#00b4ab" fill-opacity=".09"/>
-<text x="755.6" y="625.6" text-anchor="start" class="repo">e-ticketing-help…</text>
-<text x="755.6" y="640.6" text-anchor="start" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.35s"><title>SIAKAD-Mini · Go</title>
+<circle cx="701" cy="240" r="14" fill="#00add8" fill-opacity=".1" class="halo"/>
+<circle cx="701" cy="240" r="6.5" fill="#00add8" stroke="#0d1117" stroke-width="2"/>
+<text x="688" y="262" text-anchor="end" class="repo">SIAKAD-Mini</text>
 </g>
-<g class="pop" style="animation-delay:0.56s"><title>membran-iot-3d · JavaScript · 0 stars</title>
-<circle cx="600.0" cy="620.0" r="7.0" fill="#f1e05a" fill-opacity=".9"/>
-<circle cx="600.0" cy="620.0" r="15.0" fill="#f1e05a" fill-opacity=".09"/>
-<text x="600.0" y="640.0" text-anchor="middle" class="repo">membran-iot-3d</text>
-<text x="600.0" y="655.0" text-anchor="middle" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.40s"><title>be-admin-seagres · TypeScript</title>
+<circle cx="790" cy="364" r="14" fill="#3178c6" fill-opacity=".1" class="halo"/>
+<circle cx="790" cy="364" r="6.5" fill="#3178c6" stroke="#0d1117" stroke-width="2"/>
+<text x="777" y="352" text-anchor="end" class="repo">be-admin-seagres</text>
 </g>
-<g class="pop" style="animation-delay:0.60s"><title>to_do_list · JavaScript · 0 stars</title>
-<circle cx="456.4" cy="605.6" r="7.0" fill="#f1e05a" fill-opacity=".9"/>
-<circle cx="456.4" cy="605.6" r="15.0" fill="#f1e05a" fill-opacity=".09"/>
-<text x="444.4" y="625.6" text-anchor="end" class="repo">to_do_list</text>
-<text x="444.4" y="640.6" text-anchor="end" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.45s"><title>LoadSync · Blade</title>
+<circle cx="838" cy="260" r="14" fill="#f7523f" fill-opacity=".1" class="halo"/>
+<circle cx="838" cy="260" r="6.5" fill="#f7523f" stroke="#0d1117" stroke-width="2"/>
+<text x="825" y="282" text-anchor="end" class="repo">LoadSync</text>
 </g>
-<g class="pop" style="animation-delay:0.64s"><title>enerva-iot · C++ · 0 stars</title>
-<circle cx="330.0" cy="564.3" r="7.0" fill="#f34b7d" fill-opacity=".9"/>
-<circle cx="330.0" cy="564.3" r="15.0" fill="#f34b7d" fill-opacity=".09"/>
-<text x="318.0" y="584.3" text-anchor="end" class="repo">enerva-iot</text>
-<text x="318.0" y="599.3" text-anchor="end" class="count">★ 0</text>
+<g class="pop" style="animation-delay:0.50s"><title>Laravel-Rumah-Sakit-Pendidikan-AdminLTE · HTML</title>
+<circle cx="950" cy="416" r="14" fill="#e34c26" fill-opacity=".1" class="halo"/>
+<circle cx="950" cy="416" r="6.5" fill="#e34c26" stroke="#0d1117" stroke-width="2"/>
+<text x="937" y="404" text-anchor="end" class="repo">Laravel-Rumah-Sa…</text>
 </g>
-<g class="pop" style="animation-delay:0.68s"><title>RecDit-RecommendationCredit · HTML · 0 stars</title>
-<circle cx="236.3" cy="501.0" r="7.0" fill="#e34c26" fill-opacity=".9"/>
-<circle cx="236.3" cy="501.0" r="15.0" fill="#e34c26" fill-opacity=".09"/>
-<text x="224.3" y="521.0" text-anchor="end" class="repo">RecDit-Recommend…</text>
-<text x="224.3" y="536.0" text-anchor="end" class="count">★ 0</text>
-</g>
-<g class="pop" style="animation-delay:0.72s"><title>MindRest_AI · Kotlin · 0 stars</title>
-<circle cx="186.4" cy="423.3" r="7.0" fill="#a97bff" fill-opacity=".9"/>
-<circle cx="186.4" cy="423.3" r="15.0" fill="#a97bff" fill-opacity=".09"/>
-<text x="174.4" y="427.3" text-anchor="end" class="repo">MindRest_AI</text>
-<text x="174.4" y="442.3" text-anchor="end" class="count">★ 0</text>
-</g>
-<g class="pop" style="animation-delay:0.76s"><title>go-belajar · Other · 0 stars</title>
-<circle cx="186.4" cy="340.7" r="7.0" fill="#8b949e" fill-opacity=".9"/>
-<circle cx="186.4" cy="340.7" r="15.0" fill="#8b949e" fill-opacity=".09"/>
-<text x="174.4" y="344.7" text-anchor="end" class="repo">go-belajar</text>
-<text x="174.4" y="359.7" text-anchor="end" class="count">★ 0</text>
-</g>
-<g class="pop" style="animation-delay:0.80s"><title>SkillBridge · PHP · 0 stars</title>
-<circle cx="236.3" cy="263.0" r="7.0" fill="#777bb4" fill-opacity=".9"/>
-<circle cx="236.3" cy="263.0" r="15.0" fill="#777bb4" fill-opacity=".09"/>
-<text x="224.3" y="249.0" text-anchor="end" class="repo">SkillBridge</text>
-<text x="224.3" y="264.0" text-anchor="end" class="count">★ 0</text>
-</g>
-<g class="pop" style="animation-delay:0.84s"><title>project-uas-kwu · Python · 0 stars</title>
-<circle cx="330.0" cy="199.7" r="7.0" fill="#3572a5" fill-opacity=".9"/>
-<circle cx="330.0" cy="199.7" r="15.0" fill="#3572a5" fill-opacity=".09"/>
-<text x="318.0" y="185.7" text-anchor="end" class="repo">project-uas-kwu</text>
-<text x="318.0" y="200.7" text-anchor="end" class="count">★ 0</text>
-</g>
-<g class="pop" style="animation-delay:0.88s"><title>be-admin-seagres · TypeScript · 0 stars</title>
-<circle cx="456.4" cy="158.4" r="7.0" fill="#3178c6" fill-opacity=".9"/>
-<circle cx="456.4" cy="158.4" r="15.0" fill="#3178c6" fill-opacity=".09"/>
-<text x="444.4" y="144.4" text-anchor="end" class="repo">be-admin-seagres</text>
-<text x="444.4" y="159.4" text-anchor="end" class="count">★ 0</text>
-</g>
-<circle cx="54.0" cy="680" r="6" fill="#f7523f"/><text x="67.0" y="684" class="legend">Blade · 4</text>
-<circle cx="192.0" cy="680" r="6" fill="#00add8"/><text x="205.0" y="684" class="legend">Go · 3</text>
-<circle cx="330.0" cy="680" r="6" fill="#00b4ab"/><text x="343.0" y="684" class="legend">Dart · 2</text>
-<circle cx="468.0" cy="680" r="6" fill="#f1e05a"/><text x="481.0" y="684" class="legend">JavaScript · 2</text>
-<circle cx="606.0" cy="680" r="6" fill="#f34b7d"/><text x="619.0" y="684" class="legend">C++ · 1</text>
-<circle cx="744.0" cy="680" r="6" fill="#e34c26"/><text x="757.0" y="684" class="legend">HTML · 1</text>
-<circle cx="882.0" cy="680" r="6" fill="#a97bff"/><text x="895.0" y="684" class="legend">Kotlin · 1</text>
-<circle cx="1020.0" cy="680" r="6" fill="#8b949e"/><text x="1033.0" y="684" class="legend">Other · 1</text>
+<circle cx="54.0" cy="600" r="6" fill="#f7523f"/><text x="67.0" y="604" class="legend">Blade · 2</text>
+<circle cx="192.0" cy="600" r="6" fill="#00add8"/><text x="205.0" y="604" class="legend">Go · 2</text>
+<circle cx="330.0" cy="600" r="6" fill="#e34c26"/><text x="343.0" y="604" class="legend">HTML · 2</text>
+<circle cx="468.0" cy="600" r="6" fill="#00b4ab"/><text x="481.0" y="604" class="legend">Dart · 1</text>
+<circle cx="606.0" cy="600" r="6" fill="#f1e05a"/><text x="619.0" y="604" class="legend">JavaScript · 1</text>
+<circle cx="744.0" cy="600" r="6" fill="#a97bff"/><text x="757.0" y="604" class="legend">Kotlin · 1</text>
+<circle cx="882.0" cy="600" r="6" fill="#777bb4"/><text x="895.0" y="604" class="legend">PHP · 1</text>
+<circle cx="1020.0" cy="600" r="6" fill="#3178c6"/><text x="1033.0" y="604" class="legend">TypeScript · 1</text>
 </svg>

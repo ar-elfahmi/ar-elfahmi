@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="174" viewBox="0 0 560 174" role="img" aria-label="E-Ticketing Helpdesk project card">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="142" viewBox="0 0 560 142" role="img" aria-label="E-Ticketing Helpdesk project card">
   <defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity=".15"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient></defs>
-  <rect x="1" y="1" width="558" height="172" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="558" height="140" rx="14" fill="#0d1117" stroke="#30363d"/>
   <rect x="2" y="2" width="556" height="5" rx="3" fill="url(#fade)"/>
   <circle cx="30" cy="35" r="4" fill="#58a6ff"/>
   <text x="44" y="39" class="eyebrow">MOBILE · HELPDESK</text>
   <path d="M509 32h20m-8-8 8 8-8 8" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="28" y="74" class="title">E-Ticketing Helpdesk</text>
-  <text x="28" y="96" dy="0" class="desc">Multi-role IT helpdesk ticketing app.</text>
-  <line x1="28" y1="135" x2="532" y2="135" stroke="#21262d"/>
-  <rect x="28" y="151" width="5" height="5" rx="1" fill="#58a6ff"/>
-  <text x="42" y="158" class="stack">Flutter · Dart · Supabase</text>
+  <text x="28" y="67" class="title">E-Ticketing Helpdesk</text>
+  <text x="28" y="85" dy="0" class="desc">Multi-role IT helpdesk ticketing app.</text>
+  <line x1="28" y1="112" x2="532" y2="112" stroke="#21262d"/>
+  <rect x="28" y="125" width="5" height="5" rx="1" fill="#58a6ff"/>
+  <text x="42" y="132" class="stack">Flutter · Dart · Supabase</text>
   <style>
     text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
     .eyebrow{fill:#8b949e;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;letter-spacing:1.1px}
