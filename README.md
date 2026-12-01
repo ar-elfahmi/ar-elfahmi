@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/project-map.svg" width="100%" alt="Animated map of Alfian's public repositories connected by programming language" />
+<img src="./assets/project-map.svg" width="100%" alt="Pixelated world map routing nine illustrative project nodes from Alfian's profile in Surabaya" />
 
 **Portfolio** → [elfahmi.tech](https://elfahmi.tech)
 
@@ -14,9 +14,7 @@ Surabaya, Indonesia · Open to internships and junior roles
 
 ## About
 
-I start by understanding the system, then build from first principles. Good software should make complex work clear and remain dependable in production.
-
-I study Informatics Engineering at **Universitas Airlangga**, applying that belief to web and mobile products and the infrastructure behind them.
+I study Informatics Engineering at **Universitas Airlangga**. Before I build, I learn how a system works and where the problem sits. I work from first principles to make complex work clear and software dependable in production, across web and mobile products and the infrastructure behind them.
 
 ## Tech stack
 
@@ -32,18 +30,11 @@ Also comfortable with: Midtrans (QRIS/VA), Let's Encrypt, Cloudflare, GitHub Con
 
 ## Projects
 
-<table>
-  <tr>
-    <td><a href="https://github.com/ar-elfahmi/SkillBridge"><img src="./assets/project-cards/skillbridge.svg" width="100%" alt="SkillBridge: Maps RPS competencies to industry roles and recommends learning paths. Built with PHP and TypeScript." /></a></td>
-    <td><a href="https://github.com/ar-elfahmi/MindRest_AI"><img src="./assets/project-cards/mindrest-ai.svg" width="100%" alt="MindRest AI: Ikigai-based sleep therapy assistant for Android. Built with Kotlin, Supabase, and Gemini." /></a></td>
-    <td><a href="https://github.com/ar-elfahmi/kantin-kita"><img src="./assets/project-cards/kantin-kita.svg" width="100%" alt="Kantin Kita: Self-service campus canteen with live QRIS payments. Built with Laravel, Tailwind, and Midtrans." /></a></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td><a href="https://github.com/ar-elfahmi/RecDit-RecommendationCredit"><img src="./assets/project-cards/recdit.svg" width="100%" alt="RecDit: Credit-limit recommender using Fuzzy Tsukamoto logic. Built with Vanilla JavaScript." /></a></td>
-    <td><a href="https://github.com/ar-elfahmi/e-ticketing-helpdesk"><img src="./assets/project-cards/e-ticketing-helpdesk.svg" width="100%" alt="E-Ticketing Helpdesk: Multi-role IT helpdesk ticketing app. Built with Flutter, Dart, and Supabase." /></a></td>
-  </tr>
-</table>
+<div align="center">
+<a href="https://github.com/ar-elfahmi/SkillBridge"><img src="./assets/project-cards/skillbridge.svg" width="48%" alt="SkillBridge: Maps RPS competencies to industry roles and recommends learning paths. Built with PHP and TypeScript." /></a> <a href="https://github.com/ar-elfahmi/kantin-kita"><img src="./assets/project-cards/kantin-kita.svg" width="48%" alt="Kantin Kita: Self-service campus canteen with live QRIS payments. Built with Laravel, Tailwind, and Midtrans." /></a>
+<br/>
+<a href="https://github.com/ar-elfahmi/be-admin-seagres"><img src="./assets/project-cards/admin-seagres.svg" width="48%" alt="Admin SeaGres: Fish-market catalog with fisher sourcing and product traceability. Built with Next.js, React, and Supabase." /></a> <a href="https://github.com/ar-elfahmi/MindRest_AI"><img src="./assets/project-cards/mindrest-ai.svg" width="48%" alt="MindRest AI: Ikigai-driven sleep therapy assistant for Android. Built with Kotlin, Supabase, and Gemini." /></a>
+</div>
 
 ## Connect
 
