@@ -2,14 +2,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ar-elfahmi&mode=light&v=2026-12-01" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=ar-elfahmi&mode=dark&v=2026-12-01" width="100%" alt="Animated project map connecting Alfian's public repositories by shared languages and topics" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ar-elfahmi&mode=light&v=2026-12-01" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=ar-elfahmi&mode=dark&v=2026-12-01" width="100%" alt="Color legend for the languages used across the project map" />
-</picture>
+<img src="./assets/project-map.svg" width="100%" alt="Animated map of Alfian's public repositories connected by programming language" />
 
 **Portfolio** → [elfahmi.tech](https://elfahmi.tech)
 
